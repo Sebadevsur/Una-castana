@@ -1,0 +1,156 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {  
+  background-color: #e5d5c7;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+
+}
+
+body p {
+    font-size: 1.2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.Logo-castaña {
+  max-height: 100%; /* Para que no se pase del alto del header */
+  width: 88%;
+  height: 300px;      /* Para que mantenga la proporción */
+  object-fit: contain;
+
+}
+
+.navbar ul {
+  list-style: none; /* Saca los puntitos */
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #4a3a2a;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  color: #8b5a2b; /* Cambia de color cuando pasás el mouse */
+}
+
+.main-header {
+  width: 100%;
+  height: 150px; /* Ajustá esta altura a tu gusto */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+img{
+  width: 150px;
+    height: 110px;
+    padding: 5px;
+}
+
+/* Para que las tarjetas se pongan una al lado de la otra prolijamente */
+.contenedor-grid {
+    display: flex;
+    flex-wrap: wrap; /* Si no entran, saltan a la fila de abajo */
+    justify-content: center;
+    gap: 30px; /* Espacio entre cada tarjeta */
+    padding: 20px;
+    margin-top: auto;
+}
+
+/* La "Caja" de cada producto */
+.card {
+  background-color: white;
+  border-radius: 10px;
+  width: 280px;
+  
+  /* ESTO ES LO CLAVE */
+  display: flex;
+  flex-direction: column; 
+  min-height: 380px; /* Ajustá este número hasta que entre el texto más largo */
+  
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+ 
+
+}
+
+/* El tamaño de las imágenes */
+.card img {
+    width: 100%;    /* Ocupa el ancho de la tarjeta */
+    height: 200px;  /* Altura fija para todas las fotos */
+    object-fit: cover; /* Recorta la imagen para que no se estire */
+    border-radius: 5px;
+    margin-bottom: 15px; /* SEPARA la imagen del texto de abajo */
+}
+
+/* Separación para el botón */
+.card-info {
+  /* ESTO HACE QUE EL CONTENIDO OCUPE TODO EL ESPACIO */
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; 
+  text-align: center;
+}
+
+.btn-ver {
+  /* EL RESORTE FINAL */
+  margin-top: auto; 
+  
+  padding: 10px;
+  background-color: #8b5a2b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+
+footer {
+  background-color: #333; /* Un gris oscuro o negro le da un cierre elegante */
+  color: #fdfaf5;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: space-around; /* Separa las 3 secciones que tenés */
+  flex-wrap: wrap; /* Por si se ve en celular, que se apilen */
+  margin-top: 50px; /* Para que no esté pegado a las cards */
+}
+
+.footer-section {
+  margin: 10px;
+  min-width: 200px;
+}
+
+.footer-section h5 {
+  margin-bottom: 15px;
+  border-bottom: 1px solid #e5d5c7;
+  padding-bottom: 5px;
+}
+
+.footer-section a {
+  color: #e5d5c7;
+  text-decoration: none; /* Le saca el subrayado azul feo */
+  display: block; /* Uno debajo del otro */
+  margin-bottom: 5px;
+}
+
+.footer-section p {
+ color:#fdfaf5;
+}
+
+.card:hover{
+  transform: matrix(1.2, 0, 0, 1.2, 0, 0);
+}
